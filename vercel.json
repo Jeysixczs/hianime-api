@@ -3,8 +3,8 @@
   "outputDirectory": ".",
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "/api/index.js/:path*"
+      "source": "/:honoPath*",
+      "destination": "/api/index.js"
     }
   ]
 }
