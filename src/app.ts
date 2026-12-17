@@ -7,6 +7,16 @@ import { fail } from './utils/response.js';
 import config from './config.js';
 
 const app = new Hono();
+
+if (process.env.VERCEL) {
+  app.use('*', async (c, next) => {
+    const path = c.req.path;
+    console.log(`[vercel] ${c.req.method} ${path}`);
+    await next();
+    console.log(`[vercel] ${c.req.method} ${path} -> ${c.res.status}`);
+  });
+}
+
 const origins = config.origin.includes(',')
   ? config.origin.split(',').map(o => o.trim())
   : config.origin === '*'
