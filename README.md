@@ -59,7 +59,7 @@ docker run -p 3000:3000 hianime-api
 
 ### Vercel
 
-Import the repository into Vercel. The serverless entrypoint is `api/index.ts`; `vercel.json` forwards all routes through it.
+Import the repository into Vercel. The serverless entrypoint is `api/index.ts`; `vercel.json` forwards all routes through it while preserving the original request path for Hono.
 
 ---
 
