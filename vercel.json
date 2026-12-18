@@ -1,10 +1,4 @@
 {
   "version": 2,
-  "outputDirectory": ".",
-  "rewrites": [
-    {
-      "source": "/:honoPath*",
-      "destination": "/api/index.js"
-    }
-  ]
+  "rewrites": [{ "source": "/:honoPath*", "destination": "/api" }]
 }
